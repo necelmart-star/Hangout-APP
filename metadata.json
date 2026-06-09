@@ -1,0 +1,6 @@
+{
+  "name": "Hangout",
+  "description": "Vibrant and interactive community event and social discover system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
